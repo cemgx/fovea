@@ -1,0 +1,57 @@
+[package]
+name = "fovea"
+version = "0.1.0"
+description = "Fovea — Offline AI Video & Photo Upscaler"
+authors = ["Fovea"]
+edition = "2021"
+
+[lib]
+name = "fovea_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[features]
+# Used for production builds or when a dev server is not running
+custom-protocol = ["tauri/custom-protocol"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = ["protocol-asset", "macos-private-api"] }
+tauri-plugin-dialog = "2"
+tauri-plugin-fs = "2"
+tauri-plugin-notification = "2"
+tauri-plugin-shell = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sys-locale = "0.3"
+window-vibrancy = "0.8"
+rusqlite = { version = "0.32", features = ["bundled"] }
+blake3 = { version = "1", features = ["mmap", "rayon"] }
+tokio = { version = "1", features = ["rt-multi-thread", "sync", "time", "process", "macros", "io-util"] }
+regex = "1"
+uuid = { version = "1", features = ["v4", "serde"] }
+chrono = { version = "0.4", features = ["serde"] }
+thiserror = "2"
+
+[target.'cfg(windows)'.dependencies]
+windows = { version = "0.58", features = [
+    "Win32_System_Threading",
+    "Win32_Storage_FileSystem",
+    "Win32_System_Power",
+    "Win32_Foundation",
+    "Win32_System_Performance",
+    "Win32_Graphics_Dxgi",
+    "Win32_Graphics_Dxgi_Common",
+    "Win32_System_LibraryLoader",
+    "Win32_System_Com",
+    "Win32_UI_Shell",
+    "Win32_System_SystemInformation",
+    "Win32_System_Registry",
+] }
+
+[target.'cfg(unix)'.dependencies]
+libc = "0.2"
+
+[dev-dependencies]
+tempfile = "3"

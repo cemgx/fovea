@@ -1,0 +1,46 @@
+# Build artifacts
+target/
+dist/
+build/
+out/
+src-tauri/target/
+
+# Node / JS / pnpm
+node_modules/
+.pnpm-store/
+*.tsbuildinfo
+
+# Test media, local phase 0 research & benchmark outputs
+samples/
+docs/phase0/
+research/
+*.part
+*.tmp
+
+# Engine binaries & AI model weights (fetched via scripts/fetch-engines.ps1)
+engines/
+sidecars/
+models/
+*.bin
+*.param
+*.pth
+*.onnx
+*.safetensors
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+.idea/
