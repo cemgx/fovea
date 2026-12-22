@@ -4,6 +4,13 @@ All notable changes to Fovea are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.1.1] - 2026-12-22
+
+### Changed
+
+- **Redesigned App Icon & Brand Mark**: Replaced the app icon across Windows (`.ico`), macOS (`.icns`), titlebar SVG, and favicon with a new Leica/Apple-inspired optical lens focal mark that adapts to all 5 color palettes.
+- **Montserrat Brand Wordmark**: Bundled `@fontsource-variable/montserrat` offline and applied Montserrat to the Fovea brand title across the app.
+
 ## [0.1.0] - 2026-12-20
 
 Initial open-source release of Fovea, an offline local AI video and photo upscaler for Windows 11 and macOS Apple Silicon.

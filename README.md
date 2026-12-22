@@ -4,7 +4,7 @@
 
 Fovea is an offline desktop application for upscaling videos and photos locally on Windows 11 and macOS (Apple Silicon). All processing runs on your own GPU and CPU without cloud uploads, accounts, or subscriptions.
 
-**[Download for Windows 11 (.exe)](https://github.com/cemgx/fovea/releases/download/v0.1.0/Fovea_0.1.0_x64-setup.exe)** · **[Download for macOS Apple Silicon (.dmg)](https://github.com/cemgx/fovea/releases/download/v0.1.0/Fovea_0.1.0_aarch64.dmg)** · **[All Releases](https://github.com/cemgx/fovea/releases/latest)**
+**[Download for Windows 11 (.exe)](https://github.com/cemgx/fovea/releases/download/v0.1.1/Fovea_0.1.1_x64-setup.exe)** · **[Download for macOS Apple Silicon (.dmg)](https://github.com/cemgx/fovea/releases/download/v0.1.1/Fovea_0.1.1_aarch64.dmg)** · **[All Releases](https://github.com/cemgx/fovea/releases/latest)**
 
 ![Fovea Home (Dark Mode)](docs/screenshots/home-dark.png)
 
@@ -21,7 +21,7 @@ Fovea is an offline desktop application for upscaling videos and photos locally 
 You do not need to download the source code zip. Use the installer for your operating system:
 
 #### Windows 11 (x64)
-1. Download the installer: **[Fovea_0.1.0_x64-setup.exe](https://github.com/cemgx/fovea/releases/download/v0.1.0/Fovea_0.1.0_x64-setup.exe)** (or `.msi` from the [Releases page](https://github.com/cemgx/fovea/releases/latest)).
+1. Download the installer: **[Fovea_0.1.1_x64-setup.exe](https://github.com/cemgx/fovea/releases/download/v0.1.1/Fovea_0.1.1_x64-setup.exe)** (or `.msi` from the [Releases page](https://github.com/cemgx/fovea/releases/latest)).
 2. Double-click the downloaded `.exe` file to install Fovea.
    - Because this is an unsigned open-source build, Windows SmartScreen may show a blue warning. Click **More info**, then **Run anyway**.
 3. Install the local AI engines and FFmpeg (one-time setup, ~250 MB) by running these two commands in PowerShell:
@@ -34,7 +34,7 @@ irm https://raw.githubusercontent.com/cemgx/fovea/main/scripts/fetch-engines.ps1
 4. Open **Fovea** from the Start menu, drop a video or photo, choose your target resolution (720p, 1080p, 1440p, or 4K), and click **Upscale**.
 
 #### macOS (Apple Silicon, macOS 13+)
-1. Download the disk image: **[Fovea_0.1.0_aarch64.dmg](https://github.com/cemgx/fovea/releases/download/v0.1.0/Fovea_0.1.0_aarch64.dmg)**.
+1. Download the disk image: **[Fovea_0.1.1_aarch64.dmg](https://github.com/cemgx/fovea/releases/download/v0.1.1/Fovea_0.1.1_aarch64.dmg)**.
 2. Open the `.dmg` file and drag **Fovea.app** into your **Applications** folder.
    - On first launch, macOS Gatekeeper may block unsigned apps. Right-click **Fovea.app**, choose **Open**, and confirm (or allow it in **System Settings -> Privacy & Security**).
 3. Install FFmpeg and the local AI engine (one-time setup) in Terminal:

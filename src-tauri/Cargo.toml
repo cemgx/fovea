@@ -1,6 +1,6 @@
 [package]
 name = "fovea"
-version = "0.1.0"
+version = "0.1.1"
 description = "Fovea — Offline AI Video & Photo Upscaler"
 authors = ["Fovea"]
 edition = "2021"

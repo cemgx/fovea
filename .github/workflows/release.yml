@@ -57,6 +57,6 @@ jobs:
           tagName: v__VERSION__
           releaseName: "Fovea v__VERSION__"
           releaseBody: "See CHANGELOG.md for release notes. Note: unsigned builds may trigger Windows SmartScreen or macOS Gatekeeper prompts on first launch."
-          releaseDraft: true
+          releaseDraft: false
           prerelease: false
           args: ${{ matrix.args }}
