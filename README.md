@@ -1,3 +1,5 @@
+<img src="src-tauri/icons/128x128@2x.png" alt="Fovea" width="72" height="72" />
+
 # Fovea
 
 Fovea is an offline desktop application for upscaling videos and photos locally on Windows 11 and macOS (Apple Silicon). All processing runs on your own GPU and CPU without cloud uploads, accounts, or subscriptions.

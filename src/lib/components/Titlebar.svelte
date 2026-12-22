@@ -83,12 +83,26 @@
           y="2.25"
           width="19.5"
           height="19.5"
-          rx="6"
+          rx="5.5"
           stroke="currentColor"
-          stroke-width="1.75"
+          stroke-opacity="0.82"
+          stroke-width="1.6"
         />
-        <circle cx="12" cy="12" r="4.25" stroke="var(--accent)" stroke-width="2" />
-        <circle cx="12" cy="12" r="1.6" fill="var(--accent-secondary)" />
+        <circle
+          cx="12"
+          cy="12"
+          r="6.25"
+          stroke="currentColor"
+          stroke-opacity="0.22"
+          stroke-width="1.25"
+        />
+        <path
+          d="M 9.42 8.31 A 4.5 4.5 0 0 0 14.58 15.69"
+          stroke="var(--accent)"
+          stroke-width="2"
+          stroke-linecap="round"
+        />
+        <circle cx="12" cy="12" r="1.45" fill="currentColor" />
       </svg>
     </span>
     <span class="brand-name">{title}</span>
@@ -199,9 +213,10 @@
   }
 
   .brand-name {
+    font-family: var(--font-brand);
     font-size: var(--text-sm);
-    font-weight: 600;
-    letter-spacing: -0.02em;
+    font-weight: 650;
+    letter-spacing: -0.015em;
     color: var(--text-primary);
   }
 

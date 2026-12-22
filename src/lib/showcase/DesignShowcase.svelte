@@ -713,9 +713,10 @@
 
   .header-title {
     margin: 0;
+    font-family: var(--font-brand);
     font-size: var(--text-xl);
     font-weight: 650;
-    letter-spacing: -0.025em;
+    letter-spacing: -0.02em;
     line-height: 1.2;
     color: var(--text-primary);
   }

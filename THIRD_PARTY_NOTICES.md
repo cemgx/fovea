@@ -11,6 +11,7 @@ Fovea is licensed under the GNU Affero General Public License v3.0 (AGPL-3.0). I
 | **Real-ESRGAN ncnn models** | `v0.2.5.0` | BSD-3-Clause | https://github.com/xinntao/Real-ESRGAN |
 | **FFmpeg / FFprobe** | System / Bundled | LGPL-2.1+ / GPL-2.0+ | https://ffmpeg.org/ |
 | **Inter Variable Font** (`@fontsource-variable/inter`) | Latest | OFL-1.1 | https://rsms.me/inter/ |
+| **Montserrat Variable Font** (`@fontsource-variable/montserrat`) | Latest | OFL-1.1 | https://github.com/JulietaUla/Montserrat |
 | **Tauri** | `2.x` | Apache-2.0 / MIT | https://tauri.app/ |
 | **Svelte** | `5.x` | MIT | https://svelte.dev/ |
 | **Lucide Icons** (`lucide-svelte`) | Latest | ISC | https://lucide.dev/ |

@@ -1,25 +1,46 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
   <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#1E1E22" />
-      <stop offset="100%" stop-color="#0E0E10" />
+    <linearGradient id="body" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#282A2F" />
+      <stop offset="55%" stop-color="#17191D" />
+      <stop offset="100%" stop-color="#0D0E11" />
     </linearGradient>
-    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#38A0FF" />
-      <stop offset="100%" stop-color="#0A84FF" />
+    <linearGradient id="rim" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.34" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.14" />
+    </linearGradient>
+    <linearGradient id="bezel" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4A4E57" />
+      <stop offset="100%" stop-color="#1A1C21" />
+    </linearGradient>
+    <radialGradient id="glass" cx="50%" cy="46%" r="54%">
+      <stop offset="0%" stop-color="#12161E" />
+      <stop offset="68%" stop-color="#080A0F" />
+      <stop offset="100%" stop-color="#040507" />
+    </radialGradient>
+    <linearGradient id="crescent" x1="20%" y1="15%" x2="80%" y2="85%">
+      <stop offset="0%" stop-color="#3AA0FF" />
+      <stop offset="55%" stop-color="#0A84FF" />
+      <stop offset="100%" stop-color="#005FCC" />
     </linearGradient>
   </defs>
-  <!-- Squircle base -->
-  <rect x="24" y="24" width="464" height="464" rx="108" fill="url(#bg)" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="4" />
-  <!-- Outer optical ring -->
-  <circle cx="256" cy="256" r="144" fill="none" stroke="#F5F5F7" stroke-opacity="0.92" stroke-width="22" />
-  <!-- Precision crosshair ticks -->
-  <line x1="256" y1="84" x2="256" y2="112" stroke="#F5F5F7" stroke-opacity="0.45" stroke-width="10" stroke-linecap="round" />
-  <line x1="256" y1="400" x2="256" y2="428" stroke="#F5F5F7" stroke-opacity="0.45" stroke-width="10" stroke-linecap="round" />
-  <line x1="84" y1="256" x2="112" y2="256" stroke="#F5F5F7" stroke-opacity="0.45" stroke-width="10" stroke-linecap="round" />
-  <line x1="400" y1="256" x2="428" y2="256" stroke="#F5F5F7" stroke-opacity="0.45" stroke-width="10" stroke-linecap="round" />
-  <!-- Inner fovea focus ring -->
-  <circle cx="256" cy="256" r="76" fill="none" stroke="url(#accent)" stroke-width="18" />
-  <!-- Center focal point -->
-  <circle cx="256" cy="256" r="24" fill="#F5F5F7" />
+  <!-- Anodized obsidian squircle -->
+  <rect x="30" y="30" width="452" height="452" rx="96" fill="url(#body)" stroke="url(#rim)" stroke-width="5" />
+  <!-- Machined outer lens barrel -->
+  <circle cx="256" cy="256" r="158" fill="#111317" stroke="url(#bezel)" stroke-width="14" />
+  <!-- Recessed inner lens ring -->
+  <circle cx="256" cy="256" r="126" fill="url(#glass)" stroke="#2F333B" stroke-width="5" />
+  <!-- Subtle optical glass reflection -->
+  <path d="M 164 218 A 96 96 0 0 1 348 218 A 140 72 0 0 1 164 218 Z" fill="#FFFFFF" fill-opacity="0.06" />
+  <!-- Crisp sapphire optical crescent arc (bottom-left) -->
+  <path
+    d="M 207.8 187.2 A 84 84 0 0 0 304.2 324.8"
+    fill="none"
+    stroke="url(#crescent)"
+    stroke-width="15"
+    stroke-linecap="round"
+  />
+  <!-- Pinpoint crystalline center focal dot -->
+  <circle cx="256" cy="256" r="10" fill="#FFFFFF" />
 </svg>
